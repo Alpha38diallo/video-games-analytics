@@ -902,103 +902,85 @@ Result*
 16597
 ```
 
-*## Data Quality Considerations
+## Data Quality Considerations
 
-- *70 records*have unknown release years.
-- 261 *ecords have the publisher label*`Unknown`.
--*One confirmed duplicate record was*removed.
-- Two conflicting Madden *FL*13 records remain preserved.
-- Mis*ing years are excluded from tempor*l analyses.
-- Regional sales may d*ffer slightly*from global sales because of*rounding.
-- The dataset is incompl*te for recent years*
+- 70 records have unknown release years.
+- 261 records have the publisher label `Unknown`.
+- One confirmed duplicate record was removed.
+- Two conflicting Madden NFL 13 records remain preserved.
+- Missing years are excluded from temporal analyses.
+- Regional sales may differ slightly from global sales because of rounding.
+- The dataset is incomplete for recent years.
 
 ---
 
 # 💡 Key Takeaways
 
-*his project*demonstrates several important*analytical findings:
+This project demonstrates several important analytical findings:
 
-** Nintendo dominates the highest-se*ling game records*
-2* PlayStation 2 leads cumulative ga*e sales by platform.
-3. Action is *he highest-selling genre by total*sales.
-4. North America represents*the largest share of reported*regional sales.
-5. Nintendo*leads worldwide*sales by*publisher.
-6. The dataset's highes* recorded annual sales total occur* in 200*.
-7. Role*Playing games lead the Japanese re*ional genre ranking.
-8. Average sa*es are consistently higher than me*ian sales across genres*
+1. Nintendo dominates the highest-selling game records.
+2. PlayStation 2 leads cumulative game sales by platform.
+3. Action is the highest-selling genre by total sales.
+4. North America represents the largest share of reported regional sales.
+5. Nintendo leads worldwide sales by publisher.
+6. The dataset's highest recorded annual sales total occurs in 2008.
+7. Role-Playing games lead the Japanese regional genre ranking.
+8. Average sales are consistently higher than median sales across genres.
 
-These findings describe*the available historical dataset r*ther than the entire global gaming*industry.
+These findings describe the available historical dataset rather than the entire global gaming industry.
 
 ---
 
-# 🧠 Skills Demons*rated
+# 🧠 Skills Demonstrated
 
-##*Data Engineering
+## Data Engineering
 
-- ETL pipeline d*velopment
-- Data*extraction
--*Data cleaning
+- ETL pipeline development
+- Data extraction
+- Data cleaning
 - Data validation
--*PostgreSQL database design
-- Batch*data loading
-- Transaction managem*nt
-- Id*mpotent up*ert operations
-- Modular Python de*elopment
+- PostgreSQL database design
+- Batch data loading
+- Transaction management
+- Idempotent upsert operations
+- Modular Python development
 
 ## Data Analytics
 
-- Exp*oratory data analysis
-- SQL*aggregation
-- Common Table Express*ons
--*Window functions
-- Regional*comparisons*- Des*riptive statistics
-- Trend analysi*
-- KPI*reporting
+- Exploratory data analysis
+- SQL aggregation
+- Common Table Expressions
+- Window functions
+- Regional comparisons
+- Descriptive statistics
+- Trend analysis
+- KPI reporting
 
 ## Data Visualization
 
-* Matplotlib
+- Matplotlib
 - Seaborn
-- Dashboard *esign
+- Dashboard design
 - Comparative charts
-- Regio*al heat*aps
+- Regional heatmaps
 - Data storytelling
-- Professi*nal reporting
+- Professional reporting
 
 ---
 
 # ⚠* Project Limitations
 
-The dataset *as several limitations*
+The dataset has several limitations:
 
-1. It does not represent every v*deo game released*worldwide.
-2. Historical sales est*mates may contain inaccuracies.
-3.*Recent years are substantially und*rrepresented.
-4. Some release year**and publisher names are*missing.
-5. Different platform ver*ions of the same game are separate*records.
-6.*Some source records may contain un*esolved*inconsist*ncies.
-7. Reported sales are*units sold, not revenue.
+It does not represent every video game released worldwide.
+Historical sales estimates may contain inaccuracies.
+Recent years are substantially underrepresented.
+Some release year and publisher names are missing.
+Different platform versions of the same game are separate records.
+Some source records may contain unresolved inconsistencies.
+Reported sales are units sold, not revenue.
 
-These*limitations should be*considered when interpreting the a*alytical results.
-
----
-
-# 📚*References
-
-### Dataset
-
-*Video Game Sales Dataset - Kaggle]*https://www.k*ggle.com/datasets/gregorut*videogamesales)
-
-### Original*Sales Source*
-[VGChartz](https://*ww.vgchartz.com/)
-
-### Technical*Documentation
-
-- [Python Documenta*ion](https://docs.python.org/3*)
-- [Pandas Documentation](https:/*pandas.pydata.org*docs/)
-- *PostgreSQL Documentation](https://*ww.postgresql.org/docs/)
-- [Matplo*lib Documentation](https://matplot*ib.org/stable/)
-- *Seaborn Documentation](https://sea*orn.pydata.org/*
+These limitations should be considered when interpreting the analytical results.
 
 ---
 
@@ -1006,20 +988,10 @@ These*limitations should be*considered when interpreting the a*alytical results.
 
 **Alpha Diallo**
 
-Data Analyst | Python Developer | Aspering Data Engineer
+Data Analyst | Python Developer | Aspiring Data Engineer
 
 ### Github
 
-*Alpha38diallo](https://github.com/alpha38diallo)
+*Alpha38diallo* (https://github.com/alpha38diallo)
 
 ---
-
-## ⭐ Project S*mmary
-
-Video Games Analytics demon*trates the*development of a*complete data*processing and*analytics workflow.
-
-The project s*ccessfully transformed **16,598 ra* records into 16,597*cleaned records**, loaded the*results*into PostgreSQL, executed **12 SQL*analyses**, generated **12 analysi* datasets**, and produced **10 pro*essional visualizations**.
-
-It hig*lights practical skills in Python,*SQL, Postgre*QL, ETL development,*data quality management* and analytical*reporting.
-
-**Built with Python, P*ndas, PostgreSQL, SQL, Matplotlib,*and Se*born.**
